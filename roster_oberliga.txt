@@ -398,6 +398,7 @@ hin101	Robin Thomson (Assistant Coach Hannover Indians)
 hsc	Hannover Scorpions
 hsc3	-3- Levi Holzhausen (Hannover Scorpions)
 hsc8	-8- Daniel Kettler (Hannover Scorpions)
+hsc13	-13- Rylan Schwartz (Hannover Scorpions)
 hsc14	-14- Jayden Lammel (Hannover Scorpions)
 hsc16	-16- Thomas Supis (Hannover Scorpions)
 hsc19	-19- Noah MacDonald (Hannover Scorpions)
