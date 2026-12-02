@@ -1,3 +1,3 @@
 ## Oberliga
 
-- **Hannover Scorpions**: neu: Rylan Schwartz (13)
+Keine Kaderänderungen.

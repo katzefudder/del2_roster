@@ -401,6 +401,7 @@ lf86	-86- Nikita Knaus (Lausitzer Füchse)
 lf91	-91- Tobias Krestan (Lausitzer Füchse)
 lf92	-92- Clemens Sager (Lausitzer Füchse)
 lf95	-95- Markus Freis (Lausitzer Füchse)
+lf_saffran	Noel Saffran (Lausitzer Füchse)
 lf100	Christof Kreutzer (Coach Lausitzer Füchse)
 lf101	Andre Mücke (Assistant Coach Lausitzer Füchse)
 
