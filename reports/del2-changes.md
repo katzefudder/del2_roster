@@ -1,3 +1,3 @@
 ## DEL2
 
-- **Lausitzer Füchse**: neu: Noel Saffran (?)
+- **Ravensburg Towerstars**: neu: Anthony Louis (?)

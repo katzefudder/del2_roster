@@ -1,3 +1,3 @@
 ## Oberliga
 
-Keine Kaderänderungen.
+- **Erding Gladiators**: weg: Dennis Henter, Paul Wallek
