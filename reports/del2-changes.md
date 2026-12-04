@@ -1,3 +1,3 @@
 ## DEL2
 
-- **Ravensburg Towerstars**: neu: Anthony Louis (?)
+- **EC Bad Nauheim**: Nummer: Jesse Kauhanen (4 → ?), Paul Lemke (19 → ?)
