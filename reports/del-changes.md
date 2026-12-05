@@ -1,3 +1,3 @@
 ## DEL
 
-- **ERC Ingolstadt**: neu: Blaine Byron (19)
+- **Adler Mannheim**: neu: Jonas Schwarz (27)
