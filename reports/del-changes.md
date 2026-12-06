@@ -1,3 +1,3 @@
 ## DEL
 
-- **Adler Mannheim**: neu: Jonas Schwarz (27)
+Keine Kaderänderungen.
