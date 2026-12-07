@@ -1,4 +1,3 @@
 ## Oberliga
 
-- **EHC Neuwied**: neu: Lukas Schulte (32)
-- **ESV Kaufbeuren**: neu: Teemu Lepaus (15)
+- **Höchstadt Alligators**: neu: Jesse Kauhanen (44)
