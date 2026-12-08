@@ -1,3 +1,3 @@
 ## DEL2
 
-Keine Kaderänderungen.
+- **Ravensburg Towerstars**: neu: Philipp Stock (?)

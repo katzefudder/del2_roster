@@ -1,3 +1,3 @@
 ## Oberliga
 
-- **Höchstadt Alligators**: neu: Jesse Kauhanen (44)
+Keine Kaderänderungen.
