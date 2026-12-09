@@ -1,3 +1,3 @@
 ## Oberliga
 
-Keine Kaderänderungen.
+- **EV Füssen**: neu: Philipp Stock (70)

@@ -1,3 +1,4 @@
 ## DEL2
 
-- **Ravensburg Towerstars**: neu: Philipp Stock (?)
+- **Ravensburg Towerstars**: Nummer: Philipp Stock (? → 58)
+- **Starbulls Rosenheim**: neu: Emil Beck (?)
