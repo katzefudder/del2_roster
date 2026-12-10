@@ -84,6 +84,43 @@ def test_del2_team_list_and_key():
     assert sr.del2_key("https://www.del-2.org/clubs/ec-bad-nauheim_45") == "45"
 
 
+
+def stripes_card(first, last, number, role):
+    return (f'<div class="player-card"><div class="player-card-avatar"><span class="player-card-jersey">{number}</span>'
+            f'</div><div class="player-card-body"><div class="player-card-name">{first} <b>{last}</b></div>'
+            f'<div class="player-card-meta"><span><i class="bi"></i> {role} </span></div></div></div>')
+
+
+def test_del2_officials_from_teamstripes_page():
+    page = soup('<h2>Hauptschiedsrichter</h2><div class="player-card-grid">'
+                + stripes_card("Maik", "Blankart", "#23", "Hauptschiedsrichter")
+                + stripes_card("Caroline", "Butt", "#10", "Hauptschiedsrichter")
+                + '</div><h2>Linespersonen</h2><div class="player-card-grid">'
+                + stripes_card("Claus Clemens", "Behrendt", "#97", "Linesperson")
+                + stripes_card("Ohne", "Nummer", "", "Linesperson") + "</div>")
+    referees, linespersons = sr.del2_officials(page)
+    assert (referees.name, referees.officials, referees.players) == (
+        "DEL2 Hauptschiedsrichter", True, [Person("Maik Blankart", 23), Person("Caroline Butt", 10)])
+    assert linespersons.name == "DEL2 Linespersons"
+    assert linespersons.players == [Person("Claus Clemens Behrendt", 97), Person("Ohne Nummer")]
+    assert sr.load_codes(sr.LEAGUES["del2"])[referees.key] == "sr"
+    assert sr.load_codes(sr.LEAGUES["del2"])[linespersons.key] == "ls"
+
+
+def test_del2_officials_missing_group_is_an_error():
+    with pytest.raises(sr.ScrapeError):
+        sr.del2_officials(soup(stripes_card("Maik", "Blankart", "#23", "Hauptschiedsrichter")))
+
+
+def test_officials_come_after_teams_and_do_not_count_as_teams():
+    teams = [TeamRoster("x", "Zeta Club", "u", [Person("Ada Alt", 4)]),
+             TeamRoster("r", "DEL2 Hauptschiedsrichter", "u", [Person("Maik Blankart", 23)], officials=True)]
+    text = sr.render(teams, {"x": "ze", "r": "sr"})
+    assert text.index("- Zeta Club -") < text.index("- DEL2 Hauptschiedsrichter -")
+    assert "sr23\t-23- Maik Blankart (DEL2 Hauptschiedsrichter)" in text
+    problems = sr.check_plausibility(sr.LEAGUES["del2"], teams, {})
+    assert any("nur 1 Teams" in p for p in problems)
+
 # --- Output -------------------------------------------------------------------------
 
 def test_render_in_captioner_format():

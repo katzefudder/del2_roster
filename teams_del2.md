@@ -12,3 +12,8 @@
 - `lf`: https://www.del-2.org/clubs/lausitzer-fuechse_30
 - `rt`: https://www.del-2.org/clubs/ravensburg-towerstars_39
 - `rh`: https://www.del-2.org/clubs/starbulls-rosenheim_16
+
+Schiedsrichter (Team Stripes, https://www.del-2.org/teamstripes/):
+
+- `sr`: https://www.del-2.org/teamstripes/#hauptschiedsrichter
+- `ls`: https://www.del-2.org/teamstripes/#linespersonen

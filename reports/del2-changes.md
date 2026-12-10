@@ -1,3 +1,4 @@
 ## DEL2
 
-- **Dresdner Eislöwen**: neu: Leo Hafenrichter (19)
+- **DEL2 Hauptschiedsrichter**: neu in der Liga
+- **DEL2 Linespersons**: neu in der Liga

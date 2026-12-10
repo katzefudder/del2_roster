@@ -6,7 +6,7 @@ scraped daily from the official league sites by GitHub Actions.
 | File | Source |
 |---|---|
 | `roster_del.txt` | penny-del.org: team list `/teams`, players `/teams/<team>/kader`, coaches `/teams/<team>/infos` |
-| `roster_del2.txt` | del-2.org: team list `/clubs`, players and officials on `/clubs/<team>_<id>` |
+| `roster_del2.txt` | del-2.org: team list `/clubs`, players and officials on `/clubs/<team>_<id>`, referees and linespersons from `/teamstripes/` |
 | `roster_oberliga.txt` | deb-online.live: current division from `/liga/herren/oberliga-nord/` and `…-sued/`, team list from the standings, players and coach from `/team/?teamId=…`. These pages are rendered by a JavaScript widget, so they are opened in headless Chromium (Playwright), images and fonts blocked, 2 s between pages. |
 
 ## Using it in Captioner
@@ -37,6 +37,9 @@ bn101	Dominic Auger (Assistant Coach EC Bad Nauheim)
 - `<code><number>`: player. Without a number, or with a number taken twice: `<code>_<lastname>`.
 - `<code>100`: head coach, `101`, `102`, …: assistant coaches.
 - Teams sorted by name, players by number.
+- DEL2 referees follow the teams as two sections: `sr<number>` head referees
+  (`sr23	-23- Maik Blankart (DEL2 Hauptschiedsrichter)`), `ls<number>` linespersons
+  (`ls97	-97- Claus Clemens Behrendt (DEL2 Linespersons)`). Their codes are in `teams_del2.md`.
 
 ## Team codes
 

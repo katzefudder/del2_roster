@@ -58,6 +58,7 @@ class TeamRoster:
     url: str
     players: list[Person] = field(default_factory=list)
     staff: list[Person] = field(default_factory=list)
+    officials: bool = False  # referees: listed after the teams, not counted as a team
 
 
 class ScrapeError(Exception):
@@ -211,6 +212,9 @@ DEL2_BASE = "https://www.del-2.org"
 
 
 def del2_key(url: str) -> str:
+    stripes = re.search(r"/teamstripes/#([a-z]+)", url)
+    if stripes:
+        return f"teamstripes-{stripes.group(1)}"
     match = re.search(r"/clubs/[a-z0-9-]+_(\d+)", url)
     if not match:
         raise ValueError(f"no DEL2 club URL: {url}")
@@ -257,13 +261,37 @@ def del2_staff(page: BeautifulSoup) -> list[Person]:
     return staff
 
 
+# Team Stripes: one card per official, role in .player-card-meta, number in .player-card-jersey.
+STRIPES_GROUPS = {  # role on the card -> (anchor in teams_del2.md, section name)
+    "hauptschiedsrichter": ("hauptschiedsrichter", "DEL2 Hauptschiedsrichter"),
+    "linesperson": ("linespersonen", "DEL2 Linespersons"),
+}
+
+
+def del2_officials(page: BeautifulSoup) -> list[TeamRoster]:
+    groups: dict[str, TeamRoster] = {}
+    for card in page.select(".player-card"):
+        group = STRIPES_GROUPS.get(text_of(card.select_one(".player-card-meta")).casefold())
+        name = person_name(text_of(card.select_one(".player-card-name")))
+        if not group or not name:
+            continue
+        anchor, title = group
+        url = f"{DEL2_BASE}/teamstripes/#{anchor}"
+        roster = groups.setdefault(anchor, TeamRoster(del2_key(url), title, url, officials=True))
+        roster.players.append(Person(name, parse_number(text_of(card.select_one(".player-card-jersey")))))
+    missing = [title for anchor, title in STRIPES_GROUPS.values() if anchor not in groups]
+    if missing:
+        raise ScrapeError(f"Team Stripes: keine {', '.join(missing)} ({DEL2_BASE}/teamstripes/)")
+    return list(groups.values())
+
+
 def scrape_del2(http: Http) -> list[TeamRoster]:
     teams = []
     for url in del2_team_urls(http.get(f"{DEL2_BASE}/clubs")):
         page = http.get(url)
         name = text_of(page.select_one(".teamHeader h1") or page.select_one("h1")) or del2_key(url)
         teams.append(TeamRoster(del2_key(url), name, url, del2_players(page), del2_staff(page)))
-    return teams
+    return teams + del2_officials(http.get(f"{DEL2_BASE}/teamstripes/"))
 
 
 # --- Oberliga (deb-online.live) ---------------------------------------------------
@@ -485,7 +513,7 @@ def render_team(code: str, team: TeamRoster) -> str:
 
 
 def render(teams: list[TeamRoster], codes: dict[str, str]) -> str:
-    ordered = sorted(teams, key=lambda team: team.name.casefold())
+    ordered = sorted(teams, key=lambda team: (team.officials, team.name.casefold()))
     return "\n\n".join(render_team(codes[team.key], team) for team in ordered) + "\n"
 
 
@@ -516,13 +544,14 @@ def adopt_spelling(teams: list[TeamRoster], previous: dict[str, dict]) -> None:
 
 def check_plausibility(league: League, teams: list[TeamRoster], previous: dict[str, dict]) -> list[str]:
     problems = []
-    if len(teams) < league.min_teams:
-        problems.append(f"nur {len(teams)} Teams gefunden (mindestens {league.min_teams} erwartet)")
+    clubs = sum(not team.officials for team in teams)
+    if clubs < league.min_teams:
+        problems.append(f"nur {clubs} Teams gefunden (mindestens {league.min_teams} erwartet)")
     for team in teams:
         count = len({player.name.casefold() for player in team.players})
         before = len(previous.get(team.name, {}))
         if count < MIN_PLAYERS:
-            problems.append(f"{team.name}: nur {count} Spieler ({team.url})")
+            problems.append(f"{team.name}: nur {count} {'Personen' if team.officials else 'Spieler'} ({team.url})")
         elif before >= SHRINK_BASE and count < before * MAX_SHRINK:
             problems.append(f"{team.name}: {count} statt bisher {before} Spieler ({team.url})")
     return problems
@@ -581,7 +610,7 @@ def update(league: League, http: Http, force: bool = False) -> bool:
     if text != previous_text:
         league.roster_file.write_text(text, encoding="utf-8")
     print("\n".join(report))
-    print(f"{len(teams)} Teams, {sum(len(team.players) for team in teams)} Spieler → {league.roster_file.name}")
+    print(f"{len(teams)} Teams/Gruppen, {sum(len(team.players) for team in teams)} Personen → {league.roster_file.name}")
     return True
 
 
