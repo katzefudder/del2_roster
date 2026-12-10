@@ -37,9 +37,8 @@ bn101	Dominic Auger (Assistant Coach EC Bad Nauheim)
 - `<code><number>`: player. Without a number, or with a number taken twice: `<code>_<lastname>`.
 - `<code>100`: head coach, `101`, `102`, …: assistant coaches.
 - Teams sorted by name, players by number.
-- DEL2 referees follow the teams as two sections: `sr<number>` head referees
-  (`sr23	-23- Maik Blankart (DEL2 Hauptschiedsrichter)`), `ls<number>` linespersons
-  (`ls97	-97- Claus Clemens Behrendt (DEL2 Linespersons)`). Their codes are in `teams_del2.md`.
+- DEL2 referees and linespersons (Team Stripes) follow the teams as one section, `str<number>`
+  (`str23	-23- Maik Blankart (DEL2 Team Stripes)`). The code is in `teams_del2.md`.
 
 ## Team codes
 

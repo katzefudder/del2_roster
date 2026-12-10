@@ -212,9 +212,8 @@ DEL2_BASE = "https://www.del-2.org"
 
 
 def del2_key(url: str) -> str:
-    stripes = re.search(r"/teamstripes/#([a-z]+)", url)
-    if stripes:
-        return f"teamstripes-{stripes.group(1)}"
+    if re.search(r"/teamstripes/?$", url):
+        return "teamstripes"
     match = re.search(r"/clubs/[a-z0-9-]+_(\d+)", url)
     if not match:
         raise ValueError(f"no DEL2 club URL: {url}")
@@ -261,28 +260,19 @@ def del2_staff(page: BeautifulSoup) -> list[Person]:
     return staff
 
 
-# Team Stripes: one card per official, role in .player-card-meta, number in .player-card-jersey.
-STRIPES_GROUPS = {  # role on the card -> (anchor in teams_del2.md, section name)
-    "hauptschiedsrichter": ("hauptschiedsrichter", "DEL2 Hauptschiedsrichter"),
-    "linesperson": ("linespersonen", "DEL2 Linespersons"),
-}
+# Team Stripes: one card per official (head referees and linespersons alike), number in .player-card-jersey.
+STRIPES_URL = f"{DEL2_BASE}/teamstripes/"
+STRIPES_ROLES = {"hauptschiedsrichter", "linesperson"}
 
 
-def del2_officials(page: BeautifulSoup) -> list[TeamRoster]:
-    groups: dict[str, TeamRoster] = {}
+def del2_officials(page: BeautifulSoup) -> TeamRoster:
+    officials = TeamRoster(del2_key(STRIPES_URL), "DEL2 Team Stripes", STRIPES_URL, officials=True)
     for card in page.select(".player-card"):
-        group = STRIPES_GROUPS.get(text_of(card.select_one(".player-card-meta")).casefold())
+        role = text_of(card.select_one(".player-card-meta")).casefold()
         name = person_name(text_of(card.select_one(".player-card-name")))
-        if not group or not name:
-            continue
-        anchor, title = group
-        url = f"{DEL2_BASE}/teamstripes/#{anchor}"
-        roster = groups.setdefault(anchor, TeamRoster(del2_key(url), title, url, officials=True))
-        roster.players.append(Person(name, parse_number(text_of(card.select_one(".player-card-jersey")))))
-    missing = [title for anchor, title in STRIPES_GROUPS.values() if anchor not in groups]
-    if missing:
-        raise ScrapeError(f"Team Stripes: keine {', '.join(missing)} ({DEL2_BASE}/teamstripes/)")
-    return list(groups.values())
+        if role in STRIPES_ROLES and name:
+            officials.players.append(Person(name, parse_number(text_of(card.select_one(".player-card-jersey")))))
+    return officials
 
 
 def scrape_del2(http: Http) -> list[TeamRoster]:
@@ -291,7 +281,7 @@ def scrape_del2(http: Http) -> list[TeamRoster]:
         page = http.get(url)
         name = text_of(page.select_one(".teamHeader h1") or page.select_one("h1")) or del2_key(url)
         teams.append(TeamRoster(del2_key(url), name, url, del2_players(page), del2_staff(page)))
-    return teams + del2_officials(http.get(f"{DEL2_BASE}/teamstripes/"))
+    return teams + [del2_officials(http.get(STRIPES_URL))]
 
 
 # --- Oberliga (deb-online.live) ---------------------------------------------------

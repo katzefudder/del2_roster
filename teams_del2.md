@@ -15,5 +15,4 @@
 
 Schiedsrichter (Team Stripes, https://www.del-2.org/teamstripes/):
 
-- `sr`: https://www.del-2.org/teamstripes/#hauptschiedsrichter
-- `ls`: https://www.del-2.org/teamstripes/#linespersonen
+- `str`: https://www.del-2.org/teamstripes/
