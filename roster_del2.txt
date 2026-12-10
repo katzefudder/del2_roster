@@ -74,6 +74,7 @@ dd	Dresdner Eislöwen
 dd4	-4- Ryan MacKinnon (Dresdner Eislöwen)
 dd9	-9- Andrew LeBlanc (Dresdner Eislöwen)
 dd13	-13- Adam Helewka (Dresdner Eislöwen)
+dd19	-19- Leo Hafenrichter (Dresdner Eislöwen)
 dd23	-23- Oliver Granz (Dresdner Eislöwen)
 dd24	-24- Simon Karlsson (Dresdner Eislöwen)
 dd26	-26- Ivan Komirist (Dresdner Eislöwen)

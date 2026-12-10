@@ -1,3 +1,3 @@
 ## Oberliga
 
-- **EV Füssen**: neu: Philipp Stock (70)
+- **Rostock Piranhas**: weg: Andreas Kuhn
