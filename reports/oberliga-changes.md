@@ -1,3 +1,3 @@
 ## Oberliga
 
-- **Rostock Piranhas**: weg: Andreas Kuhn
+- **SC Riessersee**: neu: Moussa Hackert (25), Bastian Bauer (31)
