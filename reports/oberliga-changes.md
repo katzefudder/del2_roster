@@ -1,4 +1,7 @@
 ## Oberliga
 
-- **EV Lindau Islanders**: neu: Felix Krügers (39)
-- **Heilbronner EC Falken**: neu: Tobias Meier (63); weg: Ryan Olsen
+- **EC Peiting**: neu: Lennart Rekis (68)
+- **EHC Neuwied**: weg: Lasse Naumann
+- **Füchse Duisburg**: neu: Timo Hausfelder (47)
+- **Hammer Eisbären**: neu: Till Michel (21)
+- **Heilbronner EC Falken**: neu: Lasse Naumann (23), Markus Hordt (25)

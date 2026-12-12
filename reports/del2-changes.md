@@ -1,3 +1,3 @@
 ## DEL2
 
-- **Ravensburg Towerstars**: Nummer: Anthony Louis (? → 24)
+- **EC Kassel Huskies**: neu: Michael Clarke (?)
