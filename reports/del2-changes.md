@@ -1,3 +1,3 @@
 ## DEL2
 
-- **EC Kassel Huskies**: neu: Michael Clarke (?)
+- **Lausitzer Füchse**: neu: Andreas Kuhn (28)

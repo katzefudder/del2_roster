@@ -1,3 +1,3 @@
 ## DEL
 
-- **Eisbären Berlin**: neu: Riley Damiani (13)
+Keine Kaderänderungen.
