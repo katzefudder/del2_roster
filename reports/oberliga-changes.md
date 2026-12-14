@@ -1,3 +1,3 @@
 ## Oberliga
 
-Keine Kaderänderungen.
+- **Höchstadt Alligators**: neu: Clemens Linke (96)

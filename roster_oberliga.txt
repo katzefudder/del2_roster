@@ -598,6 +598,7 @@ hec77	-77- Michail Guft-Sokolov (Höchstadt Alligators)
 hec91	-91- Maxim Scholl (Höchstadt Alligators)
 hec92	-92- Nico Zimmermann (Höchstadt Alligators)
 hec93	-93- Lano Gaden (Höchstadt Alligators)
+hec96	-96- Clemens Linke (Höchstadt Alligators)
 hec98	-98- Jonas Murrer (Höchstadt Alligators)
 hec100	Morgan Persson (Coach Höchstadt Alligators)
 
