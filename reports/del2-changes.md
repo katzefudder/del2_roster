@@ -1,3 +1,3 @@
 ## DEL2
 
-Keine Kaderänderungen.
+- **EC Kassel Huskies**: neu: Justin Lee (?)

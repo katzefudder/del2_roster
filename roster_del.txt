@@ -348,7 +348,7 @@ ffm76	-76- Daniel Wirt (Löwen Frankfurt)
 ffm77	-77- Daniel Pfaffengut (Löwen Frankfurt)
 ffm86	-86- Cameron Brace (Löwen Frankfurt)
 ffm91	-91- Austin Wagner (Löwen Frankfurt)
-ffm100	Tom Pokel (Coach Löwen Frankfurt)
+ffm100	Rob Collins (Coach Löwen Frankfurt)
 ffm101	Emil Rasmussen (Assistant Coach Löwen Frankfurt)
 
 - Nürnberg Ice Tigers -
