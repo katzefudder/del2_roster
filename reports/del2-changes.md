@@ -1,3 +1,3 @@
 ## DEL2
 
-- **EC Kassel Huskies**: neu: Justin Lee (?)
+- **EC Kassel Huskies**: neu: Mirko Pantkowski (?)
