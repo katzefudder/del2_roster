@@ -1,4 +1,5 @@
 ## DEL2
 
-- **Bietigheim Steelers**: Nummer: Mai Crnkic (42 → ?)
-- **EC Kassel Huskies**: Nummer: Justin Lee (? → 32)
+- **Dresdner Eislöwen**: Nummer: Jacob Ficenec (38 → ?)
+- **Düsseldorfer EG**: Nummer: Nico Pertuch (1 → ?)
+- **Eisbären Regensburg**: neu: Jacob Ficenec (?)

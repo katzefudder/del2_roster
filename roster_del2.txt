@@ -85,7 +85,6 @@ dd31	-31- Marvin Berbner (Dresdner Eislöwen)
 dd32	-32- Ricardo Hendreschke (Dresdner Eislöwen)
 dd33	-33- David Suvanto (Dresdner Eislöwen)
 dd37	-37- Lasse Dietzschold (Dresdner Eislöwen)
-dd38	-38- Jacob Ficenec (Dresdner Eislöwen)
 dd40	-40- Fabian Hegmann (Dresdner Eislöwen)
 dd47	-47- Sebastian Gorcik (Dresdner Eislöwen)
 dd53	-53- Connor Korte (Dresdner Eislöwen)
@@ -101,12 +100,12 @@ dd90	-90- Tylor Spink (Dresdner Eislöwen)
 dd92	-92- Tomas Andres (Dresdner Eislöwen)
 dd94	-94- Jan Nijenhuis (Dresdner Eislöwen)
 dd96	-96- Tyson Spink (Dresdner Eislöwen)
+dd_ficenec	Jacob Ficenec (Dresdner Eislöwen)
 dd100	Bohuslav Subr (Coach Dresdner Eislöwen)
 
 - Düsseldorfer EG -
 
 de	Düsseldorfer EG
-de1	-1- Nico Pertuch (Düsseldorfer EG)
 de3	-3- Levi Holzhausen (Düsseldorfer EG)
 de4	-4- Andrew Bodnarchuk (Düsseldorfer EG)
 de5	-5- Nicolas Geitner (Düsseldorfer EG)
@@ -135,6 +134,7 @@ de91	-91- Yushiroh Hirano (Düsseldorfer EG)
 de98	-98- Carter Turnbull (Düsseldorfer EG)
 de_konze	Carl Konze (Düsseldorfer EG)
 de_humer	Leon Hümer (Düsseldorfer EG)
+de_pertuch	Nico Pertuch (Düsseldorfer EG)
 de100	Harry Lange (Coach Düsseldorfer EG)
 
 - EC Bad Nauheim -
@@ -302,6 +302,7 @@ er91	-91- Taylor Vause (Eisbären Regensburg)
 er92	-92- Patrick Demetz (Eisbären Regensburg)
 er97	-97- Jeremy Bracco (Eisbären Regensburg)
 er_milic	Arthur Milic (Eisbären Regensburg)
+er_ficenec	Jacob Ficenec (Eisbären Regensburg)
 er100	Peter Flache (Coach Eisbären Regensburg)
 er101	Hugo Boisvert (Assistant Coach Eisbären Regensburg)
 
