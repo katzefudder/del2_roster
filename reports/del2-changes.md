@@ -1,5 +1,5 @@
 ## DEL2
 
-- **Dresdner Eislöwen**: Nummer: Jacob Ficenec (38 → ?)
-- **Düsseldorfer EG**: Nummer: Nico Pertuch (1 → ?)
-- **Eisbären Regensburg**: neu: Jacob Ficenec (?)
+- **EC Kassel Huskies**: Nummer: Michael Clarke (? → 90), Mirko Pantkowski (? → 95)
+- **EV Landshut**: Nummer: Jan Valasek (? → 16)
+- **Eisbären Regensburg**: Nummer: Jacob Ficenec (? → 38)
