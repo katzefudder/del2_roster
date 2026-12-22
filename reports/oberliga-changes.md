@@ -1,6 +1,5 @@
 ## Oberliga
 
-- **Erding Gladiators**: neu: David Trinkberger (36)
-- **Herner EV Miners**: neu: Ian Nash (55)
-- **Höchstadt Alligators**: neu: Leopold Ahrenberg (95)
-- **KSW Icefighters Leipzig**: neu: Jacob Stevens (82); weg: Jacob Ficenec
+- **EHF Passau Black Hawks**: neu: Anton Brunner (58)
+- **Heilbronner EC Falken**: weg: Sebastian Hon
+- **TecArt Black Dragons**: weg: Pavlo Kucheiev
