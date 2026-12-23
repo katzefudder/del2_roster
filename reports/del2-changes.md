@@ -1,3 +1,3 @@
 ## DEL2
 
-Keine Kaderänderungen.
+- **Ravensburg Towerstars**: Nummer: Philipp Stock (58 → ?)

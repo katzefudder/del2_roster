@@ -1,5 +1,4 @@
 ## Oberliga
 
-- **EHF Passau Black Hawks**: neu: Anton Brunner (58)
-- **Heilbronner EC Falken**: weg: Sebastian Hon
-- **TecArt Black Dragons**: weg: Pavlo Kucheiev
+- **EV Füssen**: neu: David Blaschke (60)
+- **Herner EV Miners**: neu: Sebastian Hon (21)

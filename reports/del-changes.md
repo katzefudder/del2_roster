@@ -1,3 +1,3 @@
 ## DEL
 
-- **Krefeld Pinguine**: neu: Kyle Rau (42)
+- **Löwen Frankfurt**: neu: Baran Bruno Cicek (40)
