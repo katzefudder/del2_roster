@@ -315,9 +315,9 @@ ko90	-90- Felix Brückmann (Kölner Haie)
 ko91	-91- Moritz Müller (Kölner Haie)
 ko92	-92- Marcel Noebels (Kölner Haie)
 ko94	-94- Robin Press (Kölner Haie)
-ko100	Thomas Berglund (Coach Kölner Haie)
-ko101	Henrik Stridh (Assistant Coach Kölner Haie)
-ko102	Manuel Kofler (Assistant Coach Kölner Haie)
+ko100	Manuel Kofler (Coach Kölner Haie)
+ko101	Tommi Satosaari (Assistant Coach Kölner Haie)
+ko102	Thomas Brandl (Assistant Coach Kölner Haie)
 
 - Löwen Frankfurt -
 

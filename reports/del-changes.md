@@ -1,3 +1,3 @@
 ## DEL
 
-- **Löwen Frankfurt**: neu: Baran Bruno Cicek (40)
+Keine Kaderänderungen.
