@@ -235,6 +235,7 @@ mm92	-92- Kevin Wall (ECDC Memmingen Indians)
 mm93	-93- Tobias Meier (ECDC Memmingen Indians)
 mm94	-94- Joshua Rust (ECDC Memmingen Indians)
 mm97	-97- Maximilian Kolb (ECDC Memmingen Indians)
+mm_hemstrom	Linus Hemström (ECDC Memmingen Indians)
 mm100	Daniel Huhn (Coach ECDC Memmingen Indians)
 mm101	Andreas Börner (Assistant Coach ECDC Memmingen Indians)
 
