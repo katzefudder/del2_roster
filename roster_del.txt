@@ -172,6 +172,7 @@ in91	-91- Riley Sheen (ERC Ingolstadt)
 in92	-92- Daniel Schmölz (ERC Ingolstadt)
 in95	-95- Philip Rosa-Preto (ERC Ingolstadt)
 in98	-98- Peter Abbandonato (ERC Ingolstadt)
+in_nidens	David Nidens (ERC Ingolstadt)
 in100	Mark French (Coach ERC Ingolstadt)
 in101	Mike Kelly (Assistant Coach ERC Ingolstadt)
 
@@ -449,8 +450,7 @@ sw78	-78- William Weber (Schwenninger Wild Wings)
 sw88	-88- Kyle Platzer (Schwenninger Wild Wings)
 sw93	-93- Sebastian Uvira (Schwenninger Wild Wings)
 sw94	-94- Phil Hungerecker (Schwenninger Wild Wings)
-sw100	Steve Walker (Coach Schwenninger Wild Wings)
-sw101	Craig Streu (Assistant Coach Schwenninger Wild Wings)
+sw100	Craig Streu (Coach Schwenninger Wild Wings)
 
 - Straubing Tigers -
 

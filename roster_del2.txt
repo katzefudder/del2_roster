@@ -62,11 +62,13 @@ we65	-65- Patrik Mühlberger (Blue Devils Weiden)
 we74	-74- Conner McLeod (Blue Devils Weiden)
 we75	-75- Maxim Golod (Blue Devils Weiden)
 we77	-77- Tyler Gron (Blue Devils Weiden)
+we78	-78- Franz Jokinen (Blue Devils Weiden)
 we79	-79- Calvin Pokorny (Blue Devils Weiden)
 we91	-91- Michael Regush (Blue Devils Weiden)
 we92	-92- Brayden Tracey (Blue Devils Weiden)
 we_mcniven	Michael McNiven (Blue Devils Weiden)
-we100	Mikhal Nemirovsky (Coach Blue Devils Weiden)
+we100	Martin Jiranek (Coach Blue Devils Weiden)
+we101	Mikhal Nemirovsky (Coach Blue Devils Weiden)
 
 - Dresdner Eislöwen -
 
@@ -449,8 +451,7 @@ rt92	-92- Mark Rassell (Ravensburg Towerstars)
 rt93	-93- Simon Sezemsky (Ravensburg Towerstars)
 rt96	-96- Niclas Hempel (Ravensburg Towerstars)
 rt97	-97- Simon Schütz (Ravensburg Towerstars)
-rt100	Eeli Parviainen (Coach Ravensburg Towerstars)
-rt101	Matthias Nemec (Assistant Coach Ravensburg Towerstars)
+rt100	Matthias Nemec (Assistant Coach Ravensburg Towerstars)
 
 - Starbulls Rosenheim -
 
