@@ -1,3 +1,3 @@
 ## DEL2
 
-- **Blue Devils Weiden**: neu: Franz Jokinen (78)
+- **Dresdner Eislöwen**: neu: Sami Aittokallio (?)

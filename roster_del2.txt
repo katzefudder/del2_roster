@@ -32,7 +32,6 @@ bi_schlenker	Colin Schlenker (Bietigheim Steelers)
 bi_scheck	Justin Scheck (Bietigheim Steelers)
 bi_crnkic	Mai Crnkic (Bietigheim Steelers)
 bi_nuss	Philipp Nuss (Bietigheim Steelers)
-bi100	Boris Blank (Coach Bietigheim Steelers)
 
 - Blue Devils Weiden -
 
@@ -68,7 +67,6 @@ we91	-91- Michael Regush (Blue Devils Weiden)
 we92	-92- Brayden Tracey (Blue Devils Weiden)
 we_mcniven	Michael McNiven (Blue Devils Weiden)
 we100	Martin Jiranek (Coach Blue Devils Weiden)
-we101	Mikhal Nemirovsky (Coach Blue Devils Weiden)
 
 - Dresdner Eislöwen -
 
@@ -104,6 +102,7 @@ dd92	-92- Tomas Andres (Dresdner Eislöwen)
 dd94	-94- Jan Nijenhuis (Dresdner Eislöwen)
 dd96	-96- Tyson Spink (Dresdner Eislöwen)
 dd_ficenec	Jacob Ficenec (Dresdner Eislöwen)
+dd_aittokallio	Sami Aittokallio (Dresdner Eislöwen)
 dd100	Bohuslav Subr (Coach Dresdner Eislöwen)
 
 - Düsseldorfer EG -
@@ -341,8 +340,7 @@ cr84	-84- Louis Brune (Eispiraten Crimmitschau)
 cr86	-86- Leon Neiger (Eispiraten Crimmitschau)
 cr88	-88- Dylan Wruck (Eispiraten Crimmitschau)
 cr89	-89- Sebastian Streu (Eispiraten Crimmitschau)
-cr100	Jussi Tuores (Coach Eispiraten Crimmitschau)
-cr101	Fabian Dahlem (Assistant Coach Eispiraten Crimmitschau)
+cr100	Fabian Dahlem (Assistant Coach Eispiraten Crimmitschau)
 
 - EV Landshut -
 
@@ -451,7 +449,8 @@ rt92	-92- Mark Rassell (Ravensburg Towerstars)
 rt93	-93- Simon Sezemsky (Ravensburg Towerstars)
 rt96	-96- Niclas Hempel (Ravensburg Towerstars)
 rt97	-97- Simon Schütz (Ravensburg Towerstars)
-rt100	Matthias Nemec (Assistant Coach Ravensburg Towerstars)
+rt100	Eeli Parviainen (Coach Ravensburg Towerstars)
+rt101	Matthias Nemec (Assistant Coach Ravensburg Towerstars)
 
 - Starbulls Rosenheim -
 

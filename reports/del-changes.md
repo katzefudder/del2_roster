@@ -1,3 +1,3 @@
 ## DEL
 
-- **ERC Ingolstadt**: neu: David Nidens (?)
+Keine Kaderänderungen.
