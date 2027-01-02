@@ -1,3 +1,3 @@
 ## DEL
 
-Keine Kaderänderungen.
+- **Grizzlys Wolfsburg**: neu: Tracey Brayden (92)

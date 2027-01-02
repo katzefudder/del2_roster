@@ -1,3 +1,3 @@
 ## DEL2
 
-- **Dresdner Eislöwen**: neu: Sami Aittokallio (?)
+- **EV Landshut**: Nummer: Jan Valasek (16 → ?)
